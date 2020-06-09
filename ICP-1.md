@@ -30,7 +30,7 @@ Reading input sentence from the console and storing in variable named "sentence"
 
 `string.replace(oldvalue, newvalue, count)`
 
-![](https://github.com/himaja29/Python_Programming/raw/master/ICP1/Screenshots/reverseString.png)
+![](https://github.com/himaja29/Python_Programming/raw/master/ICP1/Screenshots/replaceString.png)
 
 
 
