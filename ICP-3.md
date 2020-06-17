@@ -20,7 +20,7 @@ Step-3:Using `find_all` method to collect all `<a> tags` and save the `href `of 
 ## 3. Numpy
 Step-1:In The code we used numpy to generate random list with dimensions 20 between 1-20 and reshape the list into an array[4][5]
 `array1 = list1.reshape((4, 5))`
-Step-2:To change the value of highest value of each row to zero, first save all the indexes of max values into list using arange() and argmax()
-`indexes = np.arange(array1.shape[0]), np.argmax(array1, axis=1)  `                                                        and the change the values of that array index into 0.
-`array1[indexes] = 0`
+Step-2:To change the value of highest value of each row to zero, first save all the indexes of max values into list using arange() and argmax()                                                                                            
+`indexes = np.arange(array1.shape[0]), np.argmax(array1, axis=1)  `                                                                                                        and the change the values of that array index into 0.                                                               
+`array1[indexes] = 0`                                                                                                
 ![](https://github.com/himaja29/Python_Programming/raw/master/ICP3/Outputs/Replacemaxvalue.png)
